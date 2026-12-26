@@ -4,14 +4,33 @@
 
 ![Quickeo homepage](images/home.jpg)
 
-## What it is
-Quickeo is a website with 85 everyday file tools: converters, editors and compressors. The work happens in your browser, on your own computer or phone, so your files are not uploaded to be converted. There is nothing to install.
+## About the project
+Quickeo brings the small file jobs people do every day into one website: trimming a video, turning a PDF into Word, making a photo smaller, joining audio files, creating a QR code or opening an archive. Instead of installing a separate program for each job, you open a page, choose a file and save the result.
 
-- **Free to use**, on computers and phones
-- **Private**: files are processed on your device
-- **QR codes and barcodes** with 12 styles each, colours, frames and logos
-- **Light and dark** design
-- **Arabic text** is supported in captions, QR frames and PDF files
+It has 85 tools: 24 for video, 23 for PDF, 17 for images, QR codes and barcodes, 10 for audio, 8 for documents and 3 for archives.
+
+### How it works
+1. Open the tool you need, or open a file on the homepage to see what you can do with it.
+2. Choose your settings. The tool runs in your browser, so your own computer or phone does the work.
+3. Download the result, or continue with another tool without choosing the file again.
+
+### Your files and privacy
+Files you open are processed on your device and are not uploaded, with two exceptions that you start yourself: saving a result to your account, and opening a file from a link. The details are in the [privacy page](https://quickeo.app/privacy/).
+
+### Highlights
+- **Convert**: video, audio, images, PDF, Office documents and data files
+- **Edit**: trim, crop, rotate, merge, add text, sign, watermark and more
+- **Compress**: make videos, audio, images and PDF files smaller
+- **Create**: QR codes and barcodes in 12 styles each, with your colours
+- **Record**: your screen, camera or voice
+- **Arabic text**: letters are joined correctly and run from right to left in video captions
+- **Light and dark design**, on computers and phones
+
+### Who it is for
+Students, teachers, shops, offices, content creators and anyone who needs a quick result without learning a big program.
+
+### Built with
+The website uses open source software such as FFmpeg for video and sound, PDF.js for PDF files and Tesseract for reading text in scans. The full list is on the [licences page](https://quickeo.app/licenses/).
 
 ## Screenshots
 | QR code generator | All tools |
@@ -129,6 +148,10 @@ Found a problem or missing a tool? Open an issue here, or write to Support@abody
 
 ## About this repository
 This repository presents the project. Quickeo is not open source, and its source code is not published here. See [LICENSE](LICENSE.md). The open source software that Quickeo uses is listed at [quickeo.app/licenses](https://quickeo.app/licenses/).
+
+## More free apps from AbodyStudio
+- [OpenEdits](https://github.com/AbodyStudio/openedit-app): a free video editor for Mac, Windows, Linux and Android that works offline.
+- [Tandim](https://tandim.app/): a free desktop agent for Windows, Mac and Linux, with Miro, a purple fur ball that shows every click.
 
 ## Developer
 **AbodyStudio Limited**
